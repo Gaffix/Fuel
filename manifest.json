@@ -1,0 +1,63 @@
+{
+  "id": "./",
+  "name": "Fuel — Train. Track. Level up.",
+  "short_name": "Fuel",
+  "description": "Your gamified fitness companion. Track workouts, build streaks, and level up your training.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "background_color": "#111310",
+  "theme_color": "#111310",
+  "orientation": "portrait-primary",
+  "categories": [
+    "fitness",
+    "health",
+    "lifestyle"
+  ],
+  "icons": [
+    {
+      "src": "./logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Today's Workout",
+      "short_name": "Today",
+      "description": "Jump straight to today's session and daily checklist",
+      "url": "./index.html#today",
+      "icons": [
+        {
+          "src": "./logo.svg",
+          "sizes": "any",
+          "type": "image/svg+xml"
+        }
+      ]
+    },
+    {
+      "name": "Training Plan",
+      "short_name": "Plan",
+      "description": "View your weekly strength and cardio schedule",
+      "url": "./index.html#plan",
+      "icons": [
+        {
+          "src": "./logo.svg",
+          "sizes": "any",
+          "type": "image/svg+xml"
+        }
+      ]
+    }
+  ]
+}

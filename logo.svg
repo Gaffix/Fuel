@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Fuel logo">
+  <!-- App icon container -->
+  <rect x="16" y="16" width="480" height="480" rx="108" ry="108" fill="#181c16" stroke="#2d3629" stroke-width="6"/>
+
+  <!-- Subtle lime ambient glow behind emblem -->
+  <circle cx="256" cy="260" r="144" fill="#cbf36a" opacity="0.07"/>
+
+  <!-- Primary ascending 'f' stem sweeping into a sharp flame crest -->
+  <path d="M 190 418 L 204 224 C 210 144, 260 94, 356 90 C 316 130, 294 162, 286 212 L 258 418 Z" fill="#cbf36a"/>
+
+  <!-- Dynamic angled crossbar completing the 'f' letterform -->
+  <path d="M 148 256 L 326 226 C 334 225, 336 230, 333 238 L 320 272 C 318 277, 314 279, 308 280 L 144 306 C 138 307, 136 302, 138 296 L 144 264 C 145 259, 146 257, 148 256 Z" fill="#cbf36a"/>
+
+  <!-- Secondary rising flame lick for kinetic balance -->
+  <path d="M 278 418 C 336 382, 370 330, 364 268 C 344 298, 322 316, 296 322 C 308 354, 298 388, 278 418 Z" fill="#cbf36a" opacity="0.78"/>
+</svg>
