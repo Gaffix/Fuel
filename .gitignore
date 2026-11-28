@@ -8,4 +8,8 @@ android/app/build/
 android/build/
 android/local.properties
 android/captures/
+.android-user/
+.gradle-user/
+Fuel-install.apk
 *.log
+installed-fuel.apk

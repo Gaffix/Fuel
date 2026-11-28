@@ -983,6 +983,8 @@ select:focus-visible {
 /* Smooth modal backdrop */
 .modal-backdrop {
   animation: backdropFadeIn 0.3s ease both;
+  /* Keep workout sheets above the fixed mobile navigation. */
+  z-index: 60;
 }
 @keyframes backdropFadeIn {
   from { opacity: 0; }
